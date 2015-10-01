@@ -8,19 +8,19 @@ after **mostRecentGame = data['mostRecentGame'];** in a new line you put this in
 **document.title = "$"+(parseInt(potPrice)/100).toFixed(2)+" Your Page Name";**
 
 Example
-```
-    function update () {
-        $.getJSON('php/update.php', function (jsonObj) {
-            //console.log(JSON.stringify(jsonObj));
-            handleJsonResponse(jsonObj, function (data) {
-                var chat = data['chat'],
-                    pot = data['pot'],
-                    potPrice = data['potPrice'],
-                    mostRecentGame = data['mostRecentGame'];
-                document.title = "$"+(parseInt(potPrice)/100).toFixed(2)+" Your Page Name";
-            });
+```javascript
+function update () {
+    $.getJSON('php/update.php', function (jsonObj) {
+        //console.log(JSON.stringify(jsonObj));
+        handleJsonResponse(jsonObj, function (data) {
+            var chat = data['chat'],
+                pot = data['pot'],
+                potPrice = data['potPrice'],
+                mostRecentGame = data['mostRecentGame'];
+            document.title = "$"+(parseInt(potPrice)/100).toFixed(2)+" Your Page Name";
         });
-    }
+    });
+}
 ```
 ## Edit Pot Size
 
