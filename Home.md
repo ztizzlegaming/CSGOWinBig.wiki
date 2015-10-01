@@ -1,3 +1,1 @@
-Welcome to the CSGOWinBig wiki!
-
-[Basic Customization](https://github.com/ztizzlegaming/CSGOWinBig/wiki/Basic-Customization)
+1. [Basic Customization](https://github.com/ztizzlegaming/CSGOWinBig/wiki/Basic-Customization)
