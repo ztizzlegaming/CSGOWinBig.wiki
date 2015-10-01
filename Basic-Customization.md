@@ -1,4 +1,4 @@
-## Get Pot Price in Title
+### Get Pot Price in Title
 
 To get the pot price in the web page title, go to the `script.js` file and edit the `update()` function. You will need to add something like `document.title = "$"+(parseInt(potPrice)/100).toFixed(2)+" Your Page Name";`
 
