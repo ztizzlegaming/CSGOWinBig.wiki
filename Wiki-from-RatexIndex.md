@@ -8,6 +8,7 @@ after **mostRecentGame = data['mostRecentGame'];** in a new line you put this in
 **document.title = "$"+(parseInt(potPrice)/100).toFixed(2)+" Your Page Name";**
 
 Example
+```
     function update () {
         $.getJSON('php/update.php', function (jsonObj) {
             //console.log(JSON.stringify(jsonObj));
@@ -20,7 +21,7 @@ Example
             });
         });
     }
-
+```
 ## Edit Pot Size
 
 All what you need to do is go to **php/deposit.php** and serch for **$maxPotCount = 60;**
