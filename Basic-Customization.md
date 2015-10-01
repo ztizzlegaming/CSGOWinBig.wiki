@@ -16,6 +16,3 @@ function update () {
     });
 }
 ```
-
-More Information Coming Soon
-Good Luck Have Fun
