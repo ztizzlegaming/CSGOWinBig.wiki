@@ -16,4 +16,6 @@ This is incredibly easy.
 
 4) Finally we will go to the last section of the hastebin and change the one line to include the itemName in the title and class to have "showTooltip" so it is a registered tooltip.
 
-5) Reload the page and enjoy. This will show the item name when you hover over it.
+5) Before the if statement containing "rounds.length != 10" add in "Tipped.create('.showTooltip');" to prevent bugs.
+
+6) Reload the page and enjoy. This will show the item name when you hover over it.
