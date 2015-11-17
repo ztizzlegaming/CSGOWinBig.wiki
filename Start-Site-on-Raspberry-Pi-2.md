@@ -44,25 +44,25 @@ dont forget to change USERNAME to your own nickname.
 	
 now the above can take a while cuz we're now deleting everything about the user pi that was on your raspi.
 	
-15) sudo apt-get update
+15) `sudo apt-get update`
 
-16 ) sudo apt-get upgrade
+16) `sudo apt-get upgrade`
 ______________________________________________________________________________________
  BE AWARE YOU CAN MAKE YOUR SERVER MUCH MORE SECURE WITH iptables BUT THE ABOVE WILL HAVE MAKE THE BEGINNING
  TO A SECURE WEBSERVER ON YOUR RASPI 2.
  Now you can switch to your windows computer and login via SSH (Putty).
 ______________________________________________________________________________________
-17) sudo apt-get install apache2
+17) `sudo apt-get install apache2`
 
 18) Start chrome or Firefox when finished and test if your webserver works --> http://IPTOYOURRASPI
 	Tip: The Internal IP of your raspi can be easly found in your routers admin area.
 
-19) sudo apt-get install mysql-server
+19) `sudo apt-get install mysql-server`
 	When u set a psw dont forget to write it down again.
 
-20) sudo apt-get install php5 libapache2-mod-php5 phpmyadmin
+20) `sudo apt-get install php5 libapache2-mod-php5 phpmyadmin`
 
-21) sudo /etc/init.d/apache2 restart
+21) `sudo /etc/init.d/apache2 restart`
 	(This above will restart your webserver wich is apache2).
 	
 22) Test if PHP works, Use Chrome/Firefox to browse http://IPTOYOURRASPI/phpmyadmin
@@ -94,13 +94,6 @@ ________________________________________________________________________________
 	that is included in the CSGOwinbig compressed file.
 
 If your have your website like this --> /var/www/html/(Here you have index.html and the other AKA this is your webroot)
+
 Then one step behind you shall put your password file called "passwords.txt". --> /var/www/passwords.txt
 In this psw file you should add --> {"default-password":"YOUR DATABASE PASSWORD","steamAPIKey":"YOUR STEAM API KEY"}
-
-END OF WEBSERVER AND WEBSITE SETUP
-	
-	
-	
-	
-	
-	
