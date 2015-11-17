@@ -12,7 +12,7 @@ As example, this is how a secure psw looks like -->   >(D]h}`xao)'I2upP/]m<.bqy/
  Use for example http://passwordsgenerator.net/ to generate a more secure psw!
 
 ______________________________________________________________________________________________________
-1) Run the command: sudo raspi-config
+1) Run the command: `sudo raspi-config`
 
 2) Change the password for the user pi (remember to write it down).
 
@@ -22,29 +22,27 @@ ________________________________________________________________________________
 
 5) Set your hostname in Advanced -> Hostname to something clever, eg: MyWebServer
 
-7) You would want less memory to handle the graphics. This you change in Advanced -> Memory Split.
-	Set only 16 mb to GPU making more free ram to handle your website!
+7) You would want less memory to handle the graphics. This you change in Advanced -> Memory Split. Set only 16 mb to GPU making more free ram to handle your website!
 
 8) Enable SSH, Advanced -> SSH. This is so that you will be able to connect later on thru your windows
 	computer from software like Putty.
 	
 9) Create your own user. Write "groups" in terminal and you should end up with something like below:
-		pi adm dialout cdrom sudo audio video plugdev games users netdev input
+    pi adm dialout cdrom sudo audio video plugdev games users netdev input
 
-10) sudo useradd -m -G adm,dialout,cdrom,sudo,audio,video,plugdev,games,users,netdev,input USERNAME
-	dont forget to change USERNAME to your own nickname.
+10) `sudo useradd -m -G adm,dialout,cdrom,sudo,audio,video,plugdev,games,users,netdev,input USERNAME`
+dont forget to change USERNAME to your own nickname.
 	
-11) sudo passwd USERNAME  <- choose a good new psw for your new user (dont forget to write it down).
+11) `sudo passwd USERNAME` <- choose a good new psw for your new user (dont forget to write it down).
 
-12) sudo shutdown -h now  <- will shutdown the raspi.
+12) `sudo shutdown -h now`  <- will shutdown the raspi.
 
-13) Unplug the power and network cable from raspi onece then plug them oboth in again. The raspi will boot up
-	in textmode but not login auto becuase you set it not to earlier.
+13) Unplug the power and network cable from raspi onece then plug them oboth in again. The raspi will boot up in textmode but not login auto becuase you set it not to earlier.
 
 14) Login with your new user and do:
-	sudo deluser --remove-all-files pi
+    sudo deluser --remove-all-files pi
 	
-	now the above can take a while cuz we're now deleting everything about the user pi that was on your raspi.
+now the above can take a while cuz we're now deleting everything about the user pi that was on your raspi.
 	
 15) sudo apt-get update
 
