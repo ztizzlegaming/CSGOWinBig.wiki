@@ -1,5 +1,4 @@
- HOWTO CSGOwinbig site on own VPS - CMD (Terminal) ed.
- To follow this guide you need this:
+To follow this guide you need this:
 			- Raspi 2
 			- Latest Raspbian OS installed already on your raspi 2
 			- Recomended is atleast 10/10 mbit internet connection if you are to host it at home.
