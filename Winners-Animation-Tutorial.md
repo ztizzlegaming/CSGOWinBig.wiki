@@ -243,5 +243,12 @@ To this:
 		});
 	});
 
+Also, add this function at the end of "scripts.js":
+
+	function randomIntFromInterval(min,max)
+	{
+	    return Math.floor(Math.random()*(max-min+1)+min);
+	}
+
 I hope this tutorial gives you an idea on how to create the winners animation for your site.
 Big thanks to everyone who developed and contributed to CSGOWINBIG and the BOT.
