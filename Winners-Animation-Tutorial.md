@@ -42,7 +42,7 @@ First we need to create a file that will get the participants in the last pot. C
 	//If an iten is worh 1 percent it adds 1 avatar, 5 percent = 5 pictures... and so on...
 	foreach($pot as $iten){
 	
-		-/Get percentage on the iten 
+		//Get percentage on the iten 
 		$itemPrice = $iten->{'itemPrice'};
 		$percent = ($itemPrice * 100) / $potPrice;
 		$pRound = round($percent);
