@@ -3,5 +3,4 @@
 3. [Tooltips on History.html](https://github.com/ztizzlegaming/CSGOWinBig/wiki/Tool-Tips-on-History.html)
 
 People to go to for help (add yourself to this list if you can actively help):
-* [@TheAnthonyNL](http://steamcommunity.com/id/TheAnthonyNL)
 * [@andrewda](http://steamcommunity.com/id/ChoopsMLG)
