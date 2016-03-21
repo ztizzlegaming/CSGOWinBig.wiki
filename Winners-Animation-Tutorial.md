@@ -1,4 +1,3 @@
-Here is a litte tutorial for a Winner Animation at the end of the pot.
 
 Demo: [http://www.loteriacs.com](http://www.loteriacs.com)
 
